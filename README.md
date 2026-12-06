@@ -1,1 +1,2 @@
-# HitDelay-Badlion-ARANKED-
+# -HitDelay-Badlion-
+
